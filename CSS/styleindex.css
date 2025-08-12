@@ -165,6 +165,8 @@ body {
 
 .content-2 {
     display: flex;
+    width: 98%;
+    margin-left: 20px;
 }
 
 .content-2-img {
